@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'">
+<title>Zal daftari</title>
+<meta name="description" content="Zalda qaysi mashqdan necha patxot, nechtadan va necha kilo qilganingizni yozib boradigan, internetsiz ishlaydigan daftar.">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16181d" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Zal daftari">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<main id="app"><noscript>Ilova ishlashi uchun JavaScript yoqilgan bo'lishi kerak.</noscript></main>
+<nav id="nav" aria-label="Bo'limlar"></nav>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="ask" aria-labelledby="ask-text"><p id="ask-text"></p><div><button id="ask-no" class="ghost">Yo'q</button><button id="ask-yes" class="main"></button></div></dialog>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
